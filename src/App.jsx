@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Routes, Route, Link } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 
 import About from "./Page/About";
 import Courses from "./Page/Courses";
@@ -493,6 +494,7 @@ function App() {
           </div>
         </div>
       </footer>
+      <Analytics />
     </>
   );
 }
